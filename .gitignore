@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.env
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+
+# Vault
+*.hcl.tmp
+
+# Misc
+.DS_Store

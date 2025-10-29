@@ -1,0 +1,14 @@
+{
+  "Name": "VaultGuardian-Scoped-Operator",
+  "IsCustom": true,
+  "Description": "Restrict KV ops to specific resource group",
+  "Actions": [
+    "Microsoft.KeyVault/vaults/*"
+  ],
+  "NotActions": [
+    "*"
+  ],
+  "AssignableScopes": [
+    "/subscriptions/00000000-0000-0000-0000-000000000000"
+  ]
+}

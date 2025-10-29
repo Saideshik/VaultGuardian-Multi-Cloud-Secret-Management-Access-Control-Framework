@@ -1,0 +1,10 @@
+{
+  "bindings": [
+    {
+      "role": "roles/secretmanager.admin",
+      "members": [
+        "serviceAccount:sa-vg@example.iam.gserviceaccount.com"
+      ]
+    }
+  ]
+}
